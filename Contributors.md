@@ -9008,6 +9008,7 @@ Kunal Khallar - Learning to contribute :)
 - [Hema Sri Asritha](https://github.com/Hemas2004-ai) - My first open source contribution!
 - [Jeeva S](https://github.com/Jeeva3-SR) - My first open source contribution on 12-11-2026
 <<<<<<< HEAD
+- [Laxmi Avvakkanavar](https://github.com/LaxmiTech-hub) - My first open-source contribution on 12-12-2026!
 -[Aatif Equbal](https://github.com/Aatifequbal) - My first open source contribution on 12-11-2026
 - [Tejesh-c-dev](https://github.com/Tejesh-c-dev) - My first open source contribution. Starting a new journey in tech
 - [Sahaj Mishra](https://github.com/sahajmishr) - I think its the tradition to do so 
